@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GPA & CGPA Calculator</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="navbar">
+    <h1 id="navTitle">🎓 GPA Calculator</h1>
+    <div class="nav-buttons">
+      <button id="gpaBtnNav">GPA</button>
+      <button id="cgpaBtnNav">CGPA</button>
+      <button id="infoBtn">Info</button>
+    </div>
+  </div>
+
+  <!-- //GPA PAGE -->
+  <div class="page active" id="gpaPage">
+    <div class="container">
+      <div class="items2">
+        <h1>GPA Calculator</h1>
+        <button id="resetGpaBtn">Reset</button>
+      </div>
+
+      <div class="container-one">
+        <div id="rowsContainer">
+          <div class="row">
+            <input type="text" placeholder="Course">
+            <select>
+              <option value="" disabled selected hidden> Grade</option>
+              <option value="A">A</option>
+              <option value="A-">A-</option>
+              <option value="B+">B+</option>
+              <option value="B">B</option>
+              <option value="B-">B-</option>
+              <option value="C+">C+</option>
+              <option value="C">C</option>
+              <option value="C-">C-</option>
+              <option value="D+">D+</option>
+              <option value="D">D</option>
+              <option value="F">F</option>
+            </select>
+            <input type="number" placeholder="Credits">
+            <button class="removeBtn">✕</button>
+          </div>
+        </div>
+        <div class="btn">
+          <button class="btn1" id="addRowBtn">+ Add Course</button>
+        </div>
+      </div>
+    </div>
+
+    <button id="calculateBtn">Calculate GPA</button>
+    <h2 id="result">Semester GPA: 0.00</h2>
+  </div>
+
+  <!-- CGPA PAGE -->
+  <div class="page" id="cgpaPage">
+    <div class="container1">
+
+      <div class="items-n">
+        <h1>CGPA Calculator</h1>
+        <button id="resetCgpaBtn">Reset</button>
+      </div>
+
+      <div class="container-2">
+        <div class="row2">
+          <label>Previous CGPA</label>
+          <input type="number" id="prevCgpa">
+        </div>
+
+        <div class="row2">
+          <label>Previous Credits</label>
+          <input type="number" id="prevCredits">
+        </div>
+
+        <div class="row2">
+          <label>Current GPA</label>
+          <input type="number" id="newGpa">
+        </div>
+
+        <div class="row2">
+          <label>Current Credits</label>
+          <input type="number" id="newCredits">
+        </div>
+      </div>
+    </div>
+
+    <button id="cgpaBtn">Calculate CGPA</button>
+    <h2 id="cgpaResult">CGPA: 0.00</h2>
+  </div>
+
+  <!-- INFO PAGE -->
+  <div class="page" id="infoPage">
+    <div class="info-page">
+      <h1 style="text-align:center;">How It Works</h1>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>GPA Calculator</h3>
+          <p>GPA represents your academic performance for a single semester.
+            It is calculated by multiplying each subject’s grade point with its credit hours, then dividing the total by
+            overall credits. Input your semester courses, credit hours, and obtained grades. Click on Calculate GPA to
+            get your GPA. </p>
+        </div>
+
+        <div class="info-card">
+          <h3>CGPA</h3>
+          <p>CGPA shows your overall academic performance across all semesters.
+            It combines your previous GPA and current GPA based on their credit hours. Enter previous + current semester
+            data to get your CGPA instantly. Make sure to sum all the previous credit hours and then input it in
+            the previous credits section. </p>
+        </div>
+
+        <div class="info-card">
+          <h3>Tips</h3>
+          <ul>
+            <li>Don’t leave the fields empty.</li>
+            <li>Remove extra rows.</li>
+            <li>For semester 1 your GPA is equal to CGPA.</li>
+            <li>Make sure that all the fields <br> are correctly filled. </li>
+            <li>Add all the credit hours before <br> calculating CGPA.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
