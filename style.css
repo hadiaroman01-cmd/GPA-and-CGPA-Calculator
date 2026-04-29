@@ -253,7 +253,7 @@ input::placeholder {
   margin-top: 20px;
 }
 
-\.error {
+.error {
   color: red;
 }
 
